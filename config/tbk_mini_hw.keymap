@@ -12,7 +12,7 @@
             flavor = "tap-preferred";
             tapping-term-ms = <250>;
             quick-tap-ms = <150>;
-            require-prior-idle-ms = <125>;
+            require-prior-idle-ms = <175>;
             bindings = <&kp>, <&kp>;
         };
 
@@ -23,6 +23,7 @@
             flavor = "tap-preferred";
             tapping-term-ms = <200>;
             quick-tap-ms = <150>;
+            require-prior-idle-ms = <125>;
             retro-tap;
             bindings = <&mo>, <&kp>;
         };
@@ -74,9 +75,9 @@
 
         symbols {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &kp LBRC       &kp RBRC              &kp LA(AMPERSAND)      &kp KP_ASTERISK  &kp LBKT   &kp RBKT
-&trans  &trans  &trans  &trans  &trans  &trans  &kp LA(EQUAL)  &kp LA(DOLLAR)        &kp LA(PERCENT)        &kp LA(CARET)    &kp COLON  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &kp PIPE       &kp LA(EXCLAMATION)   &kp LA(AT_SIGN)        &kp LA(POUND)    &kp GRAVE  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp LBRC       &kp RBRC              &kp RA(AMPERSAND)      &kp KP_ASTERISK  &kp LBKT   &kp RBKT
+&trans  &trans  &trans  &trans  &trans  &trans  &kp RA(EQUAL)  &kp RA(DOLLAR)        &kp RA(PERCENT)        &kp RA(CARET)    &kp COLON  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp PIPE       &kp RA(EXCLAMATION)   &kp RA(AT_SIGN)        &kp RA(POUND)    &kp GRAVE  &trans
                         &trans  &trans  &trans  &kp MINUS      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
             >;
         };
