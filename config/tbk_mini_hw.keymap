@@ -27,6 +27,34 @@
             retro-tap;
             bindings = <&mo>, <&kp>;
         };
+
+        pipe_bslh: pipe_bslh {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp PIPE>, <&kp BSLH>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        lbrc_lbkt: lbrc_lbkt {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp LBRC>, <&kp LBKT>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        rbrc_rbkt: rbrc_rbkt {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp RBRC>, <&kp RBKT>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        colon_semi: colon_semi {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp COLON>, <&kp SEMI>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
     };
 
     combos {
@@ -75,9 +103,9 @@
 
         symbols {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &kp LBRC       &kp RBRC              &kp RA(AMPERSAND)      &kp KP_ASTERISK  &kp LBKT   &kp RBKT
-&trans  &trans  &trans  &trans  &trans  &trans  &kp RA(EQUAL)  &kp RA(DOLLAR)        &kp RA(PERCENT)        &kp RA(CARET)    &kp COLON  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &kp PIPE       &kp RA(EXCLAMATION)   &kp RA(AT_SIGN)        &kp RA(POUND)    &kp GRAVE  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &lbrc_lbkt     &rbrc_rbkt            &kp RA(AMPERSAND)      &kp KP_ASTERISK  &kp LBKT     &kp RBKT
+&trans  &trans  &trans  &trans  &trans  &trans  &kp RA(EQUAL)  &kp RA(DOLLAR)        &kp RA(PERCENT)        &kp RA(CARET)    &colon_semi  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &pipe_bslh     &kp RA(EXCLAMATION)   &kp RA(AT_SIGN)        &kp RA(POUND)    &kp GRAVE    &trans
                         &trans  &trans  &trans  &kp MINUS      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
             >;
         };
